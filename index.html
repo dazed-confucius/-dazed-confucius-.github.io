@@ -1,0 +1,202 @@
+<!--
+Colin Gross - Personal Website
+Unofficial student page. ‘International Space University’ named here for study use only.
+Replace placeholder content as needed.
+-->
+
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="author" content="Colin Gross" />
+  <meta name="description" content="Colin Gross - MSc student in Aerospace Medicine at ISU. Interested in space health and human spaceflight." />
+  <meta property="og:title" content="Colin Gross | ISU MSc Student" />
+  <meta property="og:description" content="Did anyone find my keys on Mars yet?" />
+  <meta property="og:type" content="website" />
+  <title>Colin Gross | ISU MSc Student</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    :root {
+      --isu-blue: #0b3d91;
+      --isu-gold: #f0b429;
+      --isu-ink:  #0d1b2a;
+      --isu-sky:  #e6f1ff;
+      --bs-font-sans-serif: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      padding-top: 4.5rem;
+    }
+
+    header.hero {
+      background-color: var(--isu-blue);
+      color: white;
+      padding: 4rem 1rem;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+    }
+
+    .timeline {
+      border-left: 3px solid var(--isu-blue);
+      padding-left: 1rem;
+    }
+
+    .timeline .item {
+      margin-bottom: 1.5rem;
+    }
+
+    .project-card {
+      border: 1px solid #ddd;
+      border-radius: 0.5rem;
+      padding: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .btn-copy {
+      margin-left: 0.5rem;
+    }
+
+    .skip-link {
+      position: absolute;
+      top: -40px;
+      left: 0;
+      background: #000;
+      color: #fff;
+      padding: 8px;
+      z-index: 100;
+    }
+
+    .skip-link:focus {
+      top: 0;
+    }
+  </style>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <nav class="navbar navbar-expand-lg fixed-top navbar-dark bg-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">Colin Gross</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#cv">CV</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item"><button class="btn btn-outline-light btn-sm ms-2" id="themeToggle" aria-label="Toggle theme"><i class="bi bi-circle-half"></i></button></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <h1>Colin Gross</h1>
+    <p>Did anyone find my keys on Mars yet?</p>
+    <div class="mt-3">
+      <a href="#projects" class="btn btn-light">Projects</a>
+      <a href="#cv" class="btn btn-outline-light">CV</a>
+      <a href="#contact" class="btn btn-light">Contact</a>
+    </div>
+    <p class="mt-4 small">Unofficial student page. ‘International Space University’ named here for study use only.</p>
+  </header>
+
+  <main id="main" class="container mt-5">
+    <section id="about" class="mb-5">
+      <h2>About</h2>
+      <div class="row">
+        <div class="col-md-4">
+          <img src="profile.jpg" alt="Profile photo of Colin Gross" class="img-fluid rounded mb-3" onerror="this.style.display='none'; document.getElementById('imgNote').style.display='block';">
+          <p id="imgNote" class="text-muted" style="display: none;">Profile image not found. Add <code>profile.jpg</code> to repo.</p>
+        </div>
+        <div class="col-md-8">
+          <p>Hi, I'm Colin. I'm a student in the MSc 2025/2026 program at the International Space University, based in Pfaeffikon SZ, Switzerland. My focus is on aerospace medicine.</p>
+          <p><strong>Focus:</strong> Aerospace medicine</p>
+          <p><strong>Tools:</strong> Python, Excel, LaTeX, STK, Git, MATLAB</p>
+          <p><strong>Languages:</strong> English, German</p>
+          <p><strong>Interests:</strong> Space health, Human factors, EVA, Planetary protection</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="mb-5">
+      <h2>Projects</h2>
+
+      <div class="project-card">
+        <h4>Space Health Simulator</h4>
+        <p>A small simulation to visualize crew health trends during long missions.</p>
+        <ul>
+          <li>Tool: Python + Matplotlib</li>
+          <li>Method: Monte Carlo modeling</li>
+          <li>Outcome: Charts and risk scores for health factors</li>
+        </ul>
+        <a href="#" class="btn btn-primary btn-sm disabled">Demo</a>
+        <a href="#" class="btn btn-outline-primary btn-sm disabled">Code</a>
+      </div>
+
+      <div class="project-card">
+        <h4>Microgravity Effects Tracker</h4>
+        <p>A dashboard for tracking human health metrics during parabolic flights.</p>
+        <ul>
+          <li>Tool: Excel + VBA</li>
+          <li>Method: Data logging and visualization</li>
+          <li>Outcome: Clear charts for team reviews</li>
+        </ul>
+        <a href="#" class="btn btn-primary btn-sm disabled">Demo</a>
+        <a href="#" class="btn btn-outline-primary btn-sm disabled">Code</a>
+      </div>
+
+      <div class="project-card">
+        <h4>EVA Risk Planner</h4>
+        <p>A tool to estimate EVA fatigue and suit stress over time.</p>
+        <ul>
+          <li>Tool: MATLAB</li>
+          <li>Method: Biomechanical modeling</li>
+          <li>Outcome: EVA activity planner with fatigue limits</li>
+        </ul>
+        <a href="#" class="btn btn-primary btn-sm disabled">Demo</a>
+        <a href="#" class="btn btn-outline-primary btn-sm disabled">Code</a>
+      </div>
+    </section>
+
+    <section id="experience" class="mb-5">
+      <h2>Experience</h2>
+      <div class="timeline">
+        <div class="item">
+          <h5>Biomedical Intern – Space Health Lab</h5>
+          <small>Summer 2024</small>
+          <p>Supported research on cardiovascular effects in microgravity. Helped analyze crew telemetry data.</p>
+        </div>
+        <div class="item">
+          <h5>Team Lead – Mars Habitat Challenge</h5>
+          <small>2023</small>
+          <p>Led a 5-person team designing a crewed Mars module. Focused on life support and crew health systems.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="cv" class="mb-5">
+      <h2>CV</h2>
+      <p id="cvNote" class="text-muted">Add <code>cv.pdf</code> to the repo root to enable this button.</p>
+      <a href="cv.pdf" id="cvBtn" class="btn btn-primary" style="display:none;" target="_blank">Open CV</a>
+    </section>
+
+    <section id="contact" class="mb-5">
+      <h2>Contact</h2>
+      <p>Email: <span
