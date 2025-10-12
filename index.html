@@ -82,6 +82,39 @@ Replace placeholder content as needed.
     .skip-link:focus {
       top: 0;
     }
+    :root {
+      --isu-blue: #0b3d91;
+    }
+
+    .hero {
+      background-color: var(--isu-blue);
+      color: white;
+     padding: 4rem 1rem;
+      text-align: center;
+    }
+
+    .astronaut-img {
+      width: 280px;
+      height: auto;
+      border-radius: 1rem;
+      transition: transform 0.3s ease;
+      cursor: pointer;
+    }
+
+    .astronaut-img:hover {
+      transform: scale(1.05);
+    }
+
+    @media (min-width: 768px) {
+      .hero {
+        text-align: left;
+        padding: 5rem 3rem;
+      }
+      .hero img {
+        max-width: 300px;
+        height: auto;
+      }
+    }
   </style>
 </head>
 <body>
@@ -115,6 +148,11 @@ Replace placeholder content as needed.
       <a href="#contact" class="btn btn-light">Contact</a>
     </div>
     <p class="mt-4 small">Unofficial student page. ‘International Space University’ named here for study use only.</p>
+
+   <!-- Astronaut Image -->
+  <img src="astronaut-cow.png"
+       alt="Astronaut riding a cow cartoon"
+       class="astronaut-img rounded shadow-sm">
   </header>
 
   <main id="main" class="container mt-5">
@@ -160,3 +198,27 @@ Replace placeholder content as needed.
     <section id="contact" class="mb-5">
       <h2>Contact</h2>
       <p>Email: colin.gross@community.isunet.edu<span
+
+          <!-- your footer or closing content goes here -->
+
+  <script>
+    const video = document.getElementById('astronautVideo');
+
+    // Play once when the page loads
+    window.addEventListener('DOMContentLoaded', () => {
+      video.play();
+    });
+
+    // Replay when clicked
+    video.addEventListener('click', () => {
+      video.currentTime = 0;
+      video.play();
+    });
+
+    // Pause when it ends
+    video.addEventListener('ended', () => {
+      video.pause();
+    });
+  </script>
+</body>
+</html>
